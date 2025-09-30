@@ -1,0 +1,6 @@
+openai==1.97.1
+pandas==2.2.3
+selenium==4.22.0
+pywin32==311
+requests==2.32.3
+openpyxl==3.1.5
